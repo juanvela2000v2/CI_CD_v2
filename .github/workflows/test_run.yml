@@ -29,3 +29,6 @@ jobs:
     - name: Test with pytest
       run: |
         pytest ./src/test.py
+#git add .
+#git commit -m "agregando github action"
+#git push -u origin main
